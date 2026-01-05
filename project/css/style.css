@@ -1,0 +1,20 @@
+
+.sidebar {
+    width: 280px;
+}
+
+.small-sidebar{
+    width: 95px;
+}
+
+.small-sidebar .sidebar-text {
+    display: none;
+}
+
+
+.small-sidebar .bi-lightning-charge::before {
+    content: "\F46C";
+    transform: rotateY(360deg);
+    transition: 1s;
+  
+}

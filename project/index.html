@@ -21,6 +21,7 @@
     <link href="./css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="./css/sidebars.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css">
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -94,7 +95,7 @@
         display: block !important;
       }
     </style>
-   <link rel="stylesheet" href="./css/style.css">
+ 
   </head>
   <body>
     <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
@@ -237,22 +238,30 @@
 
 
     <main class="d-flex flex-nowrap">
+
+
+
+
       <!-- ////// sidebar ... -->
       <div
-        class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark"
-        style="width: 280px"
+        class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark sidebar"
+        
+        id="sidebarId"
       >
         <a
           href="/"
           class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none"
         >
      <i class="bi bi-lightning-charge fs-2 me-4"></i>
-          <span class="fs-4">Sidebar</span>
+          <span class="fs-4 sidebar-text">Sidebar</span>
+
+         
         </a>
+         <span onclick="toggleSidebar()" class="fs-4 ms-5"><i class="bi bi-x-circle"></i></span>
         <hr />
         <ul class="nav nav-pills flex-column mb-auto">
           <li class="nav-item">
-            <a href="/" class="nav-link active" aria-current="page">
+            <a href="/" class="nav-link active " aria-current="page">
               <svg
                 class="bi pe-none me-2"
                 width="16"
@@ -261,7 +270,8 @@
               >
                 <use xlink:href="#home"></use>
               </svg>
-              Home
+              <span class="sidebar-text">Home</span>
+              
             </a>
           </li>
       
@@ -277,7 +287,7 @@
               >
                 <use xlink:href="#people-circle"></use>
               </svg>
-             Add Customers
+             <span class="sidebar-text">Add costumar</span>
             </a>
           </li>
         </ul>
@@ -296,7 +306,7 @@
               height="32"
               class="rounded-circle me-2"
             />
-            <strong>your name</strong>
+            <strong class="sidebar-text">your name</strong>
           </a>
           <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
             <li><a class="dropdown-item" href="#">New project...</a></li>
@@ -313,7 +323,12 @@
       <!-- navbar :: -->
       <nav class="navbar bg-body-tertiary   ">
   <div class="container-fluid justify-content-center flex-column  flex-md-row justify-content-md-between  ">
-    <a class="navbar-brand">your brand</a>
+    <a class="navbar-brand ">
+   
+      your brand
+
+    </a>
+
     <form class="d-flex" role="search">
       <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
       <button class="btn btn-outline-success" type="submit">Search</button>
@@ -356,7 +371,7 @@
     </tr>
 
   </tbody>
-</table>
+</table >
      </div>
  
     </main>
@@ -369,5 +384,12 @@
 
     <script src="./js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
     <script src="./js/sidebars.js" class="astro-vvvwv3sm"></script>
+    
+<script>
+  const toggleSidebar = ()=> {
+    sidebarId.classList.toggle("small-sidebar")
+  }
+</script>
+
   </body>
 </html>
