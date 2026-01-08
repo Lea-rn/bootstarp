@@ -244,10 +244,14 @@
 
       <!-- ////// sidebar ... -->
       <div
-        class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark sidebar"
+        class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark sidebar position-relative"
         
         id="sidebarId"
       >
+
+        <span style="right: 0; cursor: pointer;"  class="position-absolute   mt-1 me-2    ">
+     <span onclick="toggleSidebar()" class="fs-4 ms-5"><i class="bi bi-x-circle"></i></span>
+  </span>
         <a
           href="/"
           class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none"
@@ -257,7 +261,7 @@
 
          
         </a>
-         <span onclick="toggleSidebar()" class="fs-4 ms-5"><i class="bi bi-x-circle"></i></span>
+        
         <hr />
         <ul class="nav nav-pills flex-column mb-auto">
           <li class="nav-item">
@@ -384,12 +388,8 @@
 
     <script src="./js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
     <script src="./js/sidebars.js" class="astro-vvvwv3sm"></script>
-    
-<script>
-  const toggleSidebar = ()=> {
-    sidebarId.classList.toggle("small-sidebar")
-  }
-</script>
+    <script src="./js/app.js"></script>
+
 
   </body>
 </html>

@@ -16,5 +16,14 @@
     content: "\F46C";
     transform: rotateY(360deg);
     transition: 1s;
+    margin-top: 80px;
   
 }
+
+.small-sidebar .bi-x-circle::before {
+    content: "\F134";
+    margin-right: 43px;
+   
+}
+
+
